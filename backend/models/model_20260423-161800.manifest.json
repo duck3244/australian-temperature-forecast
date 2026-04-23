@@ -1,0 +1,31 @@
+{
+  "name": "model_20260423-161800",
+  "model_path": "model_20260423-161800.h5",
+  "preprocessor_path": "model_20260423-161800.preprocessor.pkl",
+  "config": {
+    "model_type": "lstm",
+    "sequence_length": 30,
+    "forecast_horizon": 7,
+    "lstm_units": [
+      128,
+      64,
+      32
+    ],
+    "epochs": 5,
+    "batch_size": 64,
+    "dataset_name": "australian_temperature_data.csv",
+    "kaggle_country": null,
+    "use_simulated": false
+  },
+  "trained_at": "2026-04-23T16:18:00",
+  "last_date": "2023-12-31",
+  "metrics": {
+    "mae": 29.551714282958383,
+    "mse": 909.3102657106255,
+    "rmse": 30.154771856384944,
+    "r2_score": -10.61905690477725,
+    "mape": 29.225838559571226,
+    "max_error": 52.36809050380701,
+    "median_ae": 29.75818242376181
+  }
+}

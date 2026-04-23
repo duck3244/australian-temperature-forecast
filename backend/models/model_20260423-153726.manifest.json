@@ -1,0 +1,31 @@
+{
+  "name": "model_20260423-153726",
+  "model_path": "model_20260423-153726.h5",
+  "preprocessor_path": "model_20260423-153726.preprocessor.pkl",
+  "config": {
+    "model_type": "lstm",
+    "sequence_length": 20,
+    "forecast_horizon": 3,
+    "lstm_units": [
+      128,
+      64,
+      32
+    ],
+    "epochs": 1,
+    "batch_size": 64,
+    "dataset_name": null,
+    "kaggle_country": null,
+    "use_simulated": true
+  },
+  "trained_at": "2026-04-23T15:37:26",
+  "last_date": "2023-12-31",
+  "metrics": {
+    "mae": 72.66743371815679,
+    "mse": 5341.81524481546,
+    "rmse": 73.08772294178729,
+    "r2_score": -67.37691442672515,
+    "mape": 72.4013921849387,
+    "max_error": 95.1152531495021,
+    "median_ae": 72.18535198066942
+  }
+}

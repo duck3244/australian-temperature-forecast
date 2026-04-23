@@ -150,3 +150,56 @@ cython_debug/
 #  and can be added to the global gitignore or merged into this file.  For a more nuclear
 #  option (not recommended) you can uncomment the following to ignore the entire idea folder.
 #.idea/
+
+# ML artifacts — new ones aren't auto-tracked (existing tracked files stay).
+# Ignore newly generated binaries/large CSVs to keep commits clean.
+# Model binaries
+backend/models/*.h5
+backend/models/*.keras
+backend/models/*.tflite
+backend/models/*.onnx
+backend/models/*.pb
+backend/models/*.pkl
+backend/models/*.joblib
+backend/models/*.ckpt
+backend/models/*.ckpt.*
+backend/models/checkpoint
+# Training logs & intermediate outputs
+backend/models/logs/
+backend/logs/
+backend/runs/
+backend/tensorboard/
+backend/results/
+# Data (large CSVs + common dataset formats)
+backend/data/*.csv
+backend/data/*.parquet
+backend/data/*.feather
+backend/data/*.h5
+backend/data/*.hdf5
+backend/data/*.npy
+backend/data/*.npz
+# Dataset archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/coverage/
+frontend/tsconfig.tsbuildinfo
+frontend/*.log
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+
+# OS / editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
